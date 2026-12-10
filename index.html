@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enzo DIBILIO, réseaux, télécoms et cybersécurité</title>
+    <meta name="description" content="Portfolio d'Enzo DIBILIO, étudiant en BUT Réseaux et Télécommunications à l'IUT Clermont Auvergne, en reconversion de l'audit vers les réseaux et télécommunications. Recherche une alternance pour septembre 2027.">
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="theme/main.css">
+</head>
+<body>
+    <a class="lienEvitement" href="#contenu">Aller au contenu</a>
+
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header class="header" id="header">
+        <div class="headerInner">
+            <a href="#accueil" class="logo">Enzo DIBILIO</a>
+            <nav aria-label="Navigation principale">
+                <ul class="mainNav" id="mainNav">
+                    <li><a class="navLink" href="#apropos">À propos</a></li>
+                    <li><a class="navLink" href="#formation">Parcours</a></li>
+                    <li><a class="navLink" href="#competences">Compétences</a></li>
+                    <li><a class="navLink" href="#projets">Projets</a></li>
+                    <li><a class="navLink" href="#experiences">Expériences</a></li>
+                    <li><a class="navLink" href="#divers">Divers</a></li>
+                    <li><a class="navLink" href="#cv">CV</a></li>
+                    <li><a class="btn btnCadre navCta" href="#contact">Me contacter</a></li>
+                </ul>
+            </nav>
+            <button class="btnNavResponsive" id="btnNav" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+
+        <!-- ===================== ACCUEIL ===================== -->
+        <section class="hero epreuve" id="accueil">
+            <div class="heroGrille">
+                <div class="heroTexte">
+                    <div class="heroPortrait"><img src="images/photo-enzo.jpg" alt="Portrait d'Enzo DIBILIO" width="690" height="690" fetchpriority="high"></div>
+                    <div class="marqueBloc" id="marqueBloc">
+                        <p class="marque" id="marque">Enzo DIBILIO</p>
+                    </div>
+                    <h1>De l’audit comptable aux réseaux et télécommunications.</h1>
+                    <p class="lead">Je recherche une <strong>alternance de 2 ans dès septembre 2027</strong>, parcours Cybersécurité.</p>
+                    <div class="btnGroup">
+                        <a href="#contact" class="btn btnPrimaire">Me contacter</a>
+                        <a href="docs/CV_DIBILIO_Enzo.pdf" download class="btn btnCadre">Télécharger mon CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== À PROPOS ===================== -->
+        <section class="section bande" id="apropos">
+            <div class="container apropos">
+                <h2>À propos de moi</h2>
+                <p class="aproposNom">Je suis <span>Enzo DIBILIO</span></p>
+                <div class="aproposTexte">
+                    <p>Actuellement étudiant en première année de BUT Réseaux et Télécommunications à l’IUT Clermont Auvergne, j’ai choisi de réorienter ma carrière vers l’informatique après un premier parcours complet en comptabilité et audit (niveau DSCG).</p>
+                    <p>Passionné depuis longtemps par le matériel informatique, le dépannage et l’optimisation technique, j’ai fait cette transition pour exercer un métier concret dans le numérique.</p>
+                    <p>Mon passé en cabinet comptable m’a apporté de la rigueur dans l’analyse, le sens de l’organisation et une vraie culture du service client. Je mets aujourd’hui ces qualités au service de l’administration systèmes, des réseaux et de la cybersécurité.</p>
+                    <p>Curieux et autonome, je me forme tous les jours sur Linux, la virtualisation et l’automatisation. Mon objectif : devenir administrateur systèmes et réseaux ou spécialiste en sécurité informatique.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PARCOURS ===================== -->
+        <section class="section" id="formation">
+            <div class="container">
+                <div class="teteSection">
+                    <h2>Mon parcours</h2>
+                    <p>Mes formations, de la plus récente à la plus ancienne, de Grenoble à Clermont-Ferrand. Cliquez sur une ligne pour voir le détail et les documents.</p>
+                </div>
+                <ol class="index">
+                    <li>
+                        <button class="ligne" data-panel="p-but">
+                            <span class="ligneDate">depuis 2026</span>
+                            <span class="ligneNom">BUT Réseaux et Télécommunications</span>
+                            <span class="ligneLieu">IUT Clermont Auvergne, Aubière, en cours</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="ligne" data-panel="p-daeu">
+                            <span class="ligneDate">2025 à 2026</span>
+                            <span class="ligneNom">DAEU B, option scientifique</span>
+                            <span class="ligneLieu">Université Grenoble Alpes</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="ligne" data-panel="p-dscg">
+                            <span class="ligneDate">2022 à 2025</span>
+                            <span class="ligneNom">DSCG, préparé en alternance</span>
+                            <span class="ligneLieu">IUT2 de Grenoble, mémoire validé</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="ligne" data-panel="p-dcg">
+                            <span class="ligneDate">2018 à 2022</span>
+                            <span class="ligneNom">DCG, Diplôme de Comptabilité et de Gestion</span>
+                            <span class="ligneLieu">IUT2 de Grenoble, obtenu en 2022</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="ligne" data-panel="p-bac">
+                            <span class="ligneDate">2018</span>
+                            <span class="ligneNom">Baccalauréat ES</span>
+                            <span class="ligneLieu">Lycée Aristide Bergès, Seyssinet-Pariset</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===================== COMPÉTENCES ===================== -->
+        <section class="section" id="competences">
+            <div class="container">
+                <div class="teteSection teteAvecOnglets">
+                    <h2>Mes compétences</h2>
+                    <div class="compNav" id="compNav" role="tablist" aria-label="Type de compétences">
+                        <button class="compNavBtn actif" role="tab" id="tab-techniques" aria-selected="true" aria-controls="techniques" data-onglet="techniques">Techniques</button>
+                        <button class="compNavBtn" role="tab" id="tab-humaines" aria-selected="false" aria-controls="humaines" tabindex="-1" data-onglet="humaines">Humaines</button>
+                    </div>
+                </div>
+
+                <div class="onglet" id="humaines" role="tabpanel" aria-labelledby="tab-humaines" hidden>
+                    <dl class="qualites">
+                        <div><dt>Rigoureux</dt><dd>Habitué au contrôle et à la vérification des données lors de missions d’audit.</dd></div>
+                        <div><dt>Organisé</dt><dd>J’ai géré en autonomie un portefeuille d’une vingtaine de dossiers clients.</dd></div>
+                        <div><dt>Adaptable</dt><dd>Je suis passé de la comptabilité aux réseaux.</dd></div>
+                        <div><dt>Résistant à la pression</dt><dd>Les périodes fiscales m’ont appris à tenir des délais serrés.</dd></div>
+                        <div><dt>Discret</dt><dd>Tenu au secret professionnel en cabinet, je sais garder une information pour moi.</dd></div>
+                        <div><dt>Anglais B2</dt><dd>Niveau validé lors de l’épreuve d’anglais des affaires du DSCG.</dd></div>
+                    </dl>
+                </div>
+
+                <div class="onglet" id="techniques" role="tabpanel" aria-labelledby="tab-techniques">
+                    <div class="containerTechnique">
+                        <div class="compNavigation">
+                            <p class="ssTitle" id="domainesTitre">Domaines</p>
+                            <div class="compNavList" id="compNavList" aria-labelledby="domainesTitre">
+                                <button class="compNavButton active" aria-pressed="true" data-comp="c-reseaux">Réseaux</button>
+                                <button class="compNavButton" aria-pressed="false" data-comp="c-telecom">Télécoms</button>
+                                <button class="compNavButton" aria-pressed="false" data-comp="c-securite">Sécurité</button>
+                                <button class="compNavButton" aria-pressed="false" data-comp="c-systemes">Systèmes</button>
+                                <button class="compNavButton" aria-pressed="false" data-comp="c-prog">Programmation</button>
+                                <button class="compNavButton" aria-pressed="false" data-comp="c-materiel">Matériel</button>
+                            </div>
+                        </div>
+
+                        <div class="compRight planche crop">
+                            <!-- Pour chaque domaine : data-niveau = remplissage de la jauge (en %), data-label = texte affiché. À ajuster. -->
+                            <div class="compBody" id="c-reseaux" data-niveau="25" data-label="Débutant">
+                                <div class="compsHeader"><h3>Réseaux</h3><p>Concevoir, configurer et dépanner un réseau local.</p></div>
+                                <div class="comps">
+                                    <div class="comp"><button class="compTitle">Architecture LAN et adressage IP</button>
+                                        <p class="compContent">Je sais concevoir un plan d’adressage IPv4, découper un réseau en sous-réseaux et identifier les équipements d’un LAN.</p></div>
+                                    <div class="comp"><button class="compTitle">VLAN, routage et commutation</button>
+                                        <p class="compContent">Configuration de commutateurs et de routeurs Cisco : VLAN, routage statique, interfaces et sécurisation des accès.</p></div>
+                                    <div class="comp"><button class="compTitle">Modèles OSI et TCP/IP</button>
+                                        <p class="compContent">Je comprends le rôle de chaque couche et je sais observer les échanges couche par couche dans Packet Tracer.</p></div>
+                                    <div class="comp"><button class="compTitle">Cisco Packet Tracer</button>
+                                        <p class="compContent">Simulation de topologies complètes, configuration en ligne de commande (Cisco IOS) et tests de connectivité.</p></div>
+                                </div>
+                            </div>
+                            <div class="compBody" id="c-telecom" data-niveau="25" data-label="Débutant" hidden>
+                                <div class="compsHeader"><h3>Télécommunications</h3><p>Comprendre comment l’information est transportée.</p></div>
+                                <div class="comps">
+                                    <div class="comp"><button class="compTitle">Étude des signaux</button>
+                                        <p class="compContent">Analyse de signaux, diagrammes de Bode, outils mathématiques pour le signal.</p></div>
+                                    <div class="comp"><button class="compTitle">Supports de transmission</button>
+                                        <p class="compContent">Caractéristiques des supports cuivre, fibre optique et radio (Wi-Fi).</p></div>
+                                </div>
+                            </div>
+                            <div class="compBody" id="c-securite" data-niveau="25" data-label="Débutant" hidden>
+                                <div class="compsHeader"><h3>Cybersécurité</h3><p>Le cœur de la formation à partir de la 2<sup>e</sup> année.</p></div>
+                                <div class="comps">
+                                    <div class="comp"><button class="compTitle">Nmap</button>
+                                        <p class="compContent">Découverte des hôtes et scan de ports pour cartographier un réseau.</p></div>
+                                    <div class="comp"><button class="compTitle">Wireshark</button>
+                                        <p class="compContent">Capture et analyse de trames pour comprendre et diagnostiquer les échanges réseau.</p></div>
+                                    <div class="comp"><button class="compTitle">Hygiène informatique</button>
+                                        <p class="compContent">Bonnes pratiques de sécurité validées par le badge CybeR&amp;T : mots de passe, mises à jour, chiffrement, phishing.</p></div>
+                                </div>
+                            </div>
+                            <div class="compBody" id="c-systemes" data-niveau="25" data-label="Débutant" hidden>
+                                <div class="compsHeader"><h3>Systèmes</h3><p>Installer et administrer un poste ou un serveur.</p></div>
+                                <div class="comps">
+                                    <div class="comp"><button class="compTitle">Linux Debian</button>
+                                        <p class="compContent">Ligne de commande, arborescence, utilisateurs et droits, gestion des services.</p></div>
+                                    <div class="comp"><button class="compTitle">Droits et système de fichiers</button>
+                                        <p class="compContent">Droits rwx, umask, partitions et systèmes de fichiers (ext4, NTFS), installation de systèmes en machine virtuelle.</p></div>
+                                    <div class="comp"><button class="compTitle">Windows 11</button>
+                                        <p class="compContent">Installation, configuration et dépannage d’un poste de travail.</p></div>
+                                </div>
+                            </div>
+                            <div class="compBody" id="c-prog" data-niveau="25" data-label="Débutant" hidden>
+                                <div class="compsHeader"><h3>Programmation</h3><p>Automatiser des tâches et créer des pages web.</p></div>
+                                <div class="comps">
+                                    <div class="comp"><button class="compTitle">Python</button>
+                                        <p class="compContent">Variables, conditions, boucles simples et imbriquées : de quoi écrire des petits scripts.</p></div>
+                                    <div class="comp"><button class="compTitle">Scripts shell (Bash)</button>
+                                        <p class="compContent">Paramètres, conditions, boucles, menus et tests sur les fichiers : six TP de scripts réalisés seul.</p></div>
+                                    <div class="comp"><button class="compTitle">HTML / CSS</button>
+                                        <p class="compContent">Structure d’une page, mise en forme, media queries. C’est avec ça que j’ai fait ce portfolio.</p></div>
+                                </div>
+                            </div>
+                            <div class="compBody" id="c-materiel" data-niveau="55" data-label="Intermédiaire" hidden>
+                                <div class="compsHeader"><h3>Matériel</h3><p>Je monte et je répare mes propres PC depuis des années.</p></div>
+                                <div class="comps">
+                                    <div class="comp"><button class="compTitle">Assemblage de PC</button>
+                                        <p class="compContent">Choix des composants, montage et installation complète d’une machine.</p></div>
+                                    <div class="comp"><button class="compTitle">Maintenance et diagnostic</button>
+                                        <p class="compContent">Identification des pannes matérielles et remplacement des pièces défectueuses.</p></div>
+                                </div>
+                            </div>
+                            <div class="compJauge">
+                                <div class="noteJauge"><span id="jaugeNiveau"></span></div>
+                                <p class="jaugeText" id="jaugeText"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PROJETS (TP et SAÉ) =====================
+             Chaque projet suit la trame du cahier des charges :
+             objectif, contexte, travail réalisé, résultats. -->
+        <section class="section sombre" id="projets">
+            <div class="container">
+                <div class="teteSection">
+                    <h2>Mes projets</h2>
+                    <p>Mes TP et SAÉ du premier semestre, en réseau, en télécoms et en système. La plupart des TP réseau et télécom ont été faits en binôme avec Myriam Choukatli, les TP système seul. Les captures, mesures et bouts de code viennent de nos comptes rendus. Les flèches passent d’un projet à l’autre et« Voir le projet » ouvre le détail.</p>
+                </div>
+                <div class="carrousel" id="carrouselProjets">
+                <ul class="grilleProjets" id="listeProjets">
+                    <li>
+                        <article class="carteProjet" id="prj-wifi">
+                            <div class="vignette"><pre class="vignetteCode" aria-hidden="true"><code>sudo sysctl -w net.ipv4.ip_forward=1
+sudo ip route add 192.168.66.0/24 via 172.25.0.66
+sudo iptables -t nat -A POSTROUTING …</code></pre></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">01</p>
+                                <h3>Créer un sous-réseau Wi-Fi et le relier au réseau de la salle</h3>
+                                <p class="carteMeta">TP Réseaux locaux 4, 5 et 6<br>Binôme</p>
+                                <p class="carteObjectif">Installer et sécuriser un point d’accès Wi-Fi, puis faire communiquer ce nouveau sous-réseau avec le réseau de la salle (172.25.0.0/16) et Internet.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-wifi" aria-label="Voir le projet : Créer un sous-réseau Wi-Fi et le relier au réseau de la salle">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-wireshark">
+                            <div class="vignette"><img src="images/projets/wireshark-icmp.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">02</p>
+                                <h3>Analyser des trames Ethernet avec Wireshark</h3>
+                                <p class="carteMeta">TP Réseaux locaux 3<br>Binôme</p>
+                                <p class="carteObjectif">Comprendre la différence entre adresse physique (MAC) et adresse logique (IP), et comment une machine trouve l’adresse MAC de son destinataire.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-wireshark" aria-label="Voir le projet : Analyser des trames Ethernet avec Wireshark">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-cable">
+                            <div class="vignette"><img src="images/projets/cable-propagation.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">03</p>
+                                <h3>Caractériser et certifier un câble Ethernet</h3>
+                                <p class="carteMeta">SAÉ 1.03, TP 9<br>Binôme, 3 h</p>
+                                <p class="carteObjectif">Mesurer les caractéristiques d’un câble à paires torsadées de 20 m (catégorie 6a) et certifier une liaison Ethernet comme le ferait un installateur.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-cable" aria-label="Voir le projet : Caractériser et certifier un câble Ethernet">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-hertz">
+                            <div class="vignette"><img src="images/projets/hertz-simulation.svg" alt="" loading="lazy" decoding="async" width="960" height="600"></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">04</p>
+                                <h3>Mesurer une transmission hertzienne à 9,4 GHz</h3>
+                                <p class="carteMeta">TP Télécom 7<br>Binôme</p>
+                                <p class="carteObjectif">Vérifier expérimentalement la formule de Friis (la puissance reçue diminue en 1/d²) et observer l’effet des réflexions au sol.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-hertz" aria-label="Voir le projet : Mesurer une transmission hertzienne à 9,4 GHz">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-vm">
+                            <div class="vignette"><img src="images/projets/vm-windows-ip.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">05</p>
+                                <h3>Installer Windows 10 et Debian en machines virtuelles</h3>
+                                <p class="carteMeta">TP Systèmes 1 et 2<br>Binôme</p>
+                                <p class="carteObjectif">Installer deux systèmes d’exploitation en environnement virtualisé et les intégrer au réseau de la salle.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-vm" aria-label="Voir le projet : Installer Windows 10 et Debian en machines virtuelles">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-shell">
+                            <div class="vignette"><pre class="vignetteCode" aria-hidden="true"><code>#!/bin/bash
+# Pseudo_dir : liste un répertoire
+if [ -d $1 ]
+then
+    for p in $( ls $1 )</code></pre></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">06</p>
+                                <h3>Maîtriser Linux en ligne de commande et écrire des scripts shell</h3>
+                                <p class="carteMeta">TP Système 1 à 6<br>Individuel</p>
+                                <p class="carteObjectif">Être autonome sous Linux : se déplacer dans l’arborescence, gérer les droits, enchaîner les commandes et automatiser des tâches avec des scripts.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-shell" aria-label="Voir le projet : Maîtriser Linux en ligne de commande et écrire des scripts shell">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-sae101">
+                            <div class="vignette"><p class="vignetteTexte" aria-hidden="true">CybeR&amp;T<span>Hygiène informatique</span></p></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">07</p>
+                                <h3>Se sensibiliser à l’hygiène informatique et à la cybersécurité</h3>
+                                <p class="carteMeta">SAÉ 1.01<br>En groupe</p>
+                                <p class="carteObjectif">Connaître les menaces numériques courantes et les bonnes pratiques de base pour protéger un système d’information.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-sae101" aria-label="Voir le projet : Se sensibiliser à l’hygiène informatique et à la cybersécurité">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="carteProjet" id="prj-sae104">
+                            <div class="vignette"><img src="images/projets/portfolio-apercu.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div>
+                            <div class="carteCorps">
+                                <p class="carteNum num" aria-hidden="true">08</p>
+                                <h3>Construire sa page Web</h3>
+                                <p class="carteMeta">SAÉ 1.04<br>Individuel</p>
+                                <p class="carteObjectif">Réaliser un portfolio pour se présenter, prouver ses compétences et soigner son e-réputation.</p>
+                                <button class="btn btnCadre" data-panel="p-prj-sae104" aria-label="Voir le projet : Construire sa page Web">Voir le projet</button>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+                <div class="carrouselNav" role="group" aria-label="Parcourir les projets">
+                    <button class="carrouselBtn" id="prjPrec" type="button" aria-controls="listeProjets" aria-label="Projet précédent"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 12.5 10 7.5l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <p class="carrouselCompteur" id="prjCompteur" aria-live="polite"></p>
+                    <button class="carrouselBtn" id="prjSuiv" type="button" aria-controls="listeProjets" aria-label="Projet suivant"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== EXPÉRIENCES ===================== -->
+        <section class="section bande" id="experiences">
+            <div class="container">
+                <div class="teteSection">
+                    <h2>Mes expériences</h2>
+                </div>
+                <ul class="index experiences">
+                    <li>
+                        <button class="ligne experience" data-panel="p-aace">
+                            <span class="ligneDate">2022 à 2026</span>
+                            <span class="ligneNom">Collaborateur comptable et auditeur</span>
+                            <span class="ligneLieu"><strong class="ligneEntreprise"><img class="logoEntreprise" src="images/logos/aace.png" alt="" width="224" height="297">Cabinet AACE</strong>Seyssins (38), alternance de 3 ans puis CDD</span>
+                            <span class="ligneResume">Tenue et révision d’une vingtaine de dossiers, missions d’audit légal, relais avec le prestataire informatique lors d’une panne critique.</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="ligne experience" data-panel="p-bps">
+                            <span class="ligneDate">2020</span>
+                            <span class="ligneNom">Stagiaire comptable</span>
+                            <span class="ligneLieu"><strong class="ligneEntreprise"><img class="logoEntreprise" src="images/logos/bps.png" alt="" width="447" height="447">Société BPS</strong>Seyssinet-Pariset (38), 2 mois</span>
+                            <span class="ligneResume">Saisie, déclarations de TVA, mise en place et paramétrage d’un progiciel.</span>
+                            <span class="ligneAction">Voir le détail</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===================== DIVERS =====================
+             Trame du cahier des charges : objectif, contexte, travail réalisé, résultats. -->
+        <section class="section" id="divers">
+            <div class="container">
+                <div class="teteSection">
+                    <h2>En dehors du BUT</h2>
+                </div>
+                <div class="divers">
+                    <article class="tuile tuileLarge">
+                        <h3>Randonnée</h3>
+                        <dl class="trame compacte">
+                            <div><dt>Objectif</dt><dd>Me dépasser à l’extérieur.</dd></div>
+                            <div><dt>Contexte</dt><dd>Sorties en montagne.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>Préparation de l’itinéraire, du matériel et de l’effort avant chaque sortie.</dd></div>
+                            <div><dt>Résultats</dt><dd>Endurance et sens de la préparation.</dd></div>
+                        </dl>
+                    </article>
+                    <article class="tuile">
+                        <h3>Mécanique</h3>
+                        <dl class="trame compacte">
+                            <div><dt>Objectif</dt><dd>Comprendre comment les choses fonctionnent et les réparer.</dd></div>
+                            <div><dt>Contexte</dt><dd>Loisir personnel.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>Diagnostic et réparations, en cherchant la cause avant de changer une pièce.</dd></div>
+                            <div><dt>Résultats</dt><dd>Le sens du diagnostic et le goût du concret, que je retrouve en dépannage réseau.</dd></div>
+                        </dl>
+                    </article>
+                    <article class="tuile">
+                        <h3>Musculation</h3>
+                        <dl class="trame compacte">
+                            <div><dt>Objectif</dt><dd>Rester en forme et progresser sur la durée.</dd></div>
+                            <div><dt>Contexte</dt><dd>Pratique régulière en salle.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>Un programme suivi semaine après semaine.</dd></div>
+                            <div><dt>Résultats</dt><dd>Régularité et persévérance.</dd></div>
+                        </dl>
+                    </article>
+                    <article class="tuile tuileLarge">
+                        <h3>Informatique</h3>
+                        <dl class="trame compacte">
+                            <div><dt>Objectif</dt><dd>Comprendre et entretenir moi-même mes machines.</dd></div>
+                            <div><dt>Contexte</dt><dd>Seul, à titre personnel, depuis plusieurs années.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>Montage complet de PC, remplacement de pièces, diagnostic de pannes.</dd></div>
+                            <div><dt>Résultats</dt><dd>C’est pour ça qu’au cabinet, je faisais le lien avec le prestataire informatique.</dd></div>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CV ===================== -->
+        <section class="section" id="cv">
+            <div class="container containerCv">
+                <div class="cvTexte">
+                    <h2>Mon CV</h2>
+                    <p class="lead">Une page qui résume mon parcours, mes compétences et mes expériences, au format PDF.</p>
+                    <a href="docs/CV_DIBILIO_Enzo.pdf" download class="btn btnCadre">Télécharger mon CV</a>
+                </div>
+                <div class="cvFeuille planche crop">
+                    <img src="images/cv-apercu.jpg" alt="Aperçu du CV d'Enzo DIBILIO" class="cvImg" width="910" height="1287" loading="lazy">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== CONTACT ===================== -->
+    <footer class="contactZone sombre" id="contact">
+        <div class="container contactInner">
+            <h2>Me contacter</h2>
+            <p class="contactAccroche">Vous recherchez un alternant en réseaux et cybersécurité pour septembre 2027 ? Écrivez-moi.</p>
+            <dl class="contacts">
+                <div><dt>E-mail</dt><dd><a href="mailto:enzo.dibilio@etu.uca.fr">enzo.dibilio@etu.uca.fr</a></dd></div>
+                <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzo-dibilio-44b960210/" target="_blank" rel="noopener">linkedin.com/in/enzo-dibilio<span class="visually-hidden"> (nouvel onglet)</span></a></dd></div>
+                <div><dt>Ville</dt><dd>Clermont-Ferrand (63)</dd></div>
+            </dl>
+            <p class="copyright">Réalisé par Enzo DIBILIO dans le cadre de la SAÉ 1.04, © 2026</p>
+        </div>
+    </footer>
+
+    <!-- ===================== PANNEAU LATÉRAL (détails) ===================== -->
+    <div class="overlayBack keep-motion" id="overlayBack"></div>
+    <aside class="overlayInfo keep-motion" id="overlayInfo" role="dialog" aria-modal="true" aria-labelledby="overlayTitre" hidden>
+        <button class="btn btnCadre btnFermer" id="overlayClose">Fermer</button>
+        <div id="overlayContent"></div>
+    </aside>
+
+    <!-- Contenu des panneaux (caché, copié dans le panneau au clic) -->
+    <div hidden>
+        <div id="p-prj-wifi" class="panneauProjet">
+            <p class="panneauNum num">Projet 01</p>
+                    <header class="projetTete">
+                        
+                        <h3>Créer un sous-réseau Wi-Fi et le relier au réseau de la salle</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>TP Réseaux locaux 4, 5 et 6</dd></div><div><dt>Format</dt><dd>Binôme</dd></div><div><dt>Outils</dt><dd>Linux, D-Link DAP-2020, Wireshark</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Installer et sécuriser un point d’accès Wi-Fi, puis faire communiquer ce nouveau sous-réseau avec le réseau de la salle (172.25.0.0/16) et Internet.</dd></div>
+                            <div><dt>Contexte</dt><dd>Trois séances de TP en binôme, avec deux PC Linux et un point d’accès D-Link. Chaque binôme crée son propre sous-réseau et doit joindre celui des voisins.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Plan d’adressage du sous-réseau Wi-Fi en /24.</li>
+                                    <li>Configuration du point d’accès : SSID, sécurité WPA2-PSK (AES), adresse IP fixe et serveur DHCP.</li>
+                                    <li>Transformation d’un PC Linux en routeur, ajout des routes statiques, puis NAT pour sortir vers le réseau de l’IUT.</li>
+                                    <li>Captures Wireshark sur chaque interface pour trouver où les paquets étaient bloqués.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai compris en pratique la différence entre un pont, un routeur et du NAT, et pourquoi un PC Linux « jette » par défaut les paquets qui ne lui sont pas destinés. J’ai appris à sécuriser un point d’accès, à écrire des routes statiques et à chercher une panne interface par interface avec Wireshark. À la fin, les pings passaient d’un sous-réseau à l’autre et vers l’extérieur.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <figure>
+<pre class="code" tabindex="0" aria-label="Commandes du TP 6"><code><span class="com"># PC1 devient routeur</span>
+sudo sysctl -w net.ipv4.ip_forward=1
+<span class="com"># route vers le sous-réseau du binôme voisin</span>
+sudo ip route add 192.168.66.0/24 via 172.25.0.66
+<span class="com"># sortie vers le réseau de l'IUT (NAT)</span>
+sudo iptables -t nat -A POSTROUTING \
+  -s 192.168.66.0/24 -o eth0 -j MASQUERADE</code></pre>
+                                <figcaption>Les trois commandes clés du TP 6.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-wireshark" class="panneauProjet">
+            <p class="panneauNum num">Projet 02</p>
+                    <header class="projetTete">
+                        
+                        <h3>Analyser des trames Ethernet avec Wireshark</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>TP Réseaux locaux 3</dd></div><div><dt>Format</dt><dd>Binôme</dd></div><div><dt>Outils</dt><dd>Wireshark, commutateur Ethernet</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Comprendre la différence entre adresse physique (MAC) et adresse logique (IP), et comment une machine trouve l’adresse MAC de son destinataire.</dd></div>
+                            <div><dt>Contexte</dt><dd>TP en binôme sur deux PC reliés par un commutateur.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Filtres de capture (uniquement ARP, uniquement ICMP) puis filtres d’affichage équivalents.</li>
+                                    <li>Décodage d’une trame Ethernet et d’un paquet ICMP champ par champ.</li>
+                                    <li>Ping vers un serveur hors du réseau : la MAC de destination est celle de la passerelle, pas celle du serveur.</li>
+                                    <li>Capture d’une connexion HTTP vers www.uca.fr.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai appris à lire une capture : une requête et une réponse ping se distinguent par le champ Type (8 et 0), les requêtes et réponses ARP par l’Opcode (1 et 2). J’ai aussi compris le rôle de la passerelle, puisque pour joindre un serveur hors du réseau, la trame part vers sa MAC. Je sais maintenant isoler un échange avec les filtres de Wireshark, ce qui me servira pour analyser des incidents réseau.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <figure>
+                                <div class="planche crop"><img src="images/projets/wireshark-icmp.jpg" alt="Capture Wireshark filtrée sur ARP et ICMP entre deux PC de la salle, montrant les requêtes et réponses ping" loading="lazy" width="967" height="650"></div>
+                                <figcaption>Capture filtrée sur ARP et ICMP entre les deux PC.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-cable" class="panneauProjet">
+            <p class="panneauNum num">Projet 03</p>
+                    <header class="projetTete">
+                        
+                        <h3>Caractériser et certifier un câble Ethernet</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>SAÉ 1.03, TP 9</dd></div><div><dt>Format</dt><dd>Binôme, 3 h</dd></div><div><dt>Outils</dt><dd>Oscilloscope, GBF, testeur Fluke DSX602</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Mesurer les caractéristiques d’un câble à paires torsadées de 20 m (catégorie 6a) et certifier une liaison Ethernet comme le ferait un installateur.</dd></div>
+                            <div><dt>Contexte</dt><dd>TP de 3 heures en binôme en salle de mesure, avec un oscilloscope Keysight, un générateur Rigol et un testeur de certification Fluke.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Identification du blindage (F/FTP) et mesure de la résistance d’un conducteur.</li>
+                                    <li>Mesure du temps de propagation avec une impulsion de 300 ns, puis de l’atténuation et de la diaphonie (NEXT, FEXT) à 20 MHz.</li>
+                                    <li>Certification de la liaison au testeur Fluke et recalage de son NVP pour retrouver la bonne longueur.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Mesures</dt><dd>
+                                <table class="mesures">
+                                    <thead><tr><th scope="col">Mesure</th><th scope="col">Attendu</th><th scope="col">Obtenu</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Temps de propagation (20 m)</td><td class="num">≈ 90 ns</td><td class="num">114 ns</td></tr>
+                                        <tr><td>NVP recalculé au testeur</td><td class="num">74 %</td><td class="num">71 %</td></tr>
+                                        <tr><td>Longueur affichée</td><td class="num">20 m</td><td class="num">20 m</td></tr>
+                                        <tr><td>Test catégorie 5e, lien canal</td><td>Réussite</td><td>Réussite</td></tr>
+                                    </tbody>
+                                </table>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai appris à me servir d’un oscilloscope et d’un testeur de certification, et à relier chaque mesure à une caractéristique du câble : temps de propagation, atténuation, diaphonie. Nos mesures s’écartaient de la théorie, alors on a cherché d’où venaient les erreurs (soudures, adaptateurs, lecture des curseurs) et on l’a expliqué dans le compte rendu.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <figure>
+                                <div class="planche crop"><img src="images/projets/cable-propagation.jpg" alt="Écran d'oscilloscope montrant l'impulsion d'entrée et l'impulsion de sortie décalée après 20 mètres de câble" loading="lazy" width="800" height="503"></div>
+                                <figcaption>L’impulsion à l’entrée et à la sortie : le décalage donne le temps de propagation.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-hertz" class="panneauProjet">
+            <p class="panneauNum num">Projet 04</p>
+                    <header class="projetTete">
+                        
+                        <h3>Mesurer une transmission hertzienne à 9,4 GHz</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>TP Télécom 7</dd></div><div><dt>Format</dt><dd>Binôme</dd></div><div><dt>Outils</dt><dd>Chambre anéchoïde, banc Leybold, tableur</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Vérifier expérimentalement la formule de Friis (la puissance reçue diminue en 1/d²) et observer l’effet des réflexions au sol.</dd></div>
+                            <div><dt>Contexte</dt><dd>TP en binôme en chambre anéchoïde, avec une antenne cornet en émission et un dipôle en réception.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Relevé de la puissance reçue de 0,77 m à 1,64 m, puis régression linéaire sur Log(Pr) en fonction de Log(d).</li>
+                                    <li>Même série de mesures avec des plaques métalliques au sol pour provoquer des réflexions.</li>
+                                    <li>Simulation dans un tableur jusqu’à 15 m pour comparer les deux situations.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai appris à confronter une formule à de vraies mesures. Nos points étaient bien alignés (R² = 0,94), mais avec une pente de −3,24 au lieu de −2 : la puissance baissait plus vite que prévu, à cause des réflexions résiduelles et de la faible distance. Avec les plaques au sol, la puissance reçue variait jusqu’à un facteur 4 selon la position, ce qui m’a fait comprendre concrètement l’évanouissement (fading). J’ai aussi progressé sur la régression linéaire dans un tableur.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <figure>
+                                <div class="planche crop"><img src="images/projets/hertz-simulation.svg" alt="Graphique : la puissance reçue sans réflexion décroît régulièrement avec la distance, alors qu'avec réflexion au sol elle oscille fortement autour de cette courbe" loading="lazy" width="760" height="400"></div>
+                                <figcaption>Simulation de 0,6 à 15 m, tracée à partir du tableur du TP.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-vm" class="panneauProjet">
+            <p class="panneauNum num">Projet 05</p>
+                    <header class="projetTete">
+                        
+                        <h3>Installer Windows 10 et Debian en machines virtuelles</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>TP Systèmes 1 et 2</dd></div><div><dt>Format</dt><dd>Binôme</dd></div><div><dt>Outils</dt><dd>VMware, Windows, Linux</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Installer deux systèmes d’exploitation en environnement virtualisé et les intégrer au réseau de la salle.</dd></div>
+                            <div><dt>Contexte</dt><dd>Deux séances de TP en binôme sur VMware Workstation Player.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Installation de Windows 10 et de Debian, avec partitionnement du disque (système, /home et swap).</li>
+                                    <li>Configuration IP en ligne de commande (<code>netsh</code> sous Windows, <code>ip</code> sous Linux).</li>
+                                    <li>Passage de la carte réseau en mode pont et création de comptes utilisateurs.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai appris à installer un système en partitionnant le disque moi-même, et à configurer une adresse IP en ligne de commande, sous Windows comme sous Linux. Je connais maintenant les différences entre NTFS et ext4 et je sais relire une configuration réseau. Les deux machines virtuelles étaient joignables sur le réseau de la salle et naviguaient sur Internet.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <figure>
+                                <div class="planche crop"><img src="images/projets/vm-windows-ip.jpg" alt="Fenêtre de propriétés IPv4 de Windows avec une adresse IP fixe, un masque, une passerelle et un serveur DNS" loading="lazy" width="846" height="619"></div>
+                                <figcaption>Configuration IP fixe de la machine virtuelle Windows.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-shell" class="panneauProjet">
+            <p class="panneauNum num">Projet 06</p>
+                    <header class="projetTete">
+                        
+                        <h3>Maîtriser Linux en ligne de commande et écrire des scripts shell</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>TP Système 1 à 6</dd></div><div><dt>Format</dt><dd>Individuel</dd></div><div><dt>Outils</dt><dd>Debian, Bash</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Être autonome sous Linux : se déplacer dans l’arborescence, gérer les droits, enchaîner les commandes et automatiser des tâches avec des scripts.</dd></div>
+                            <div><dt>Contexte</dt><dd>Six séances de TP réalisées seul, avec un compte rendu déposé à chaque séance et présenté à l’enseignant.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Arborescences, redirections et filtres (<code>tr</code>, <code>cut</code>, <code>grep</code>).</li>
+                                    <li>Droits et <code>umask</code> : comprendre pourquoi un dossier est créé en 755 (777 − 022).</li>
+                                    <li>Scripts : sauvegarde avec <code>tar</code>, calculatrice, menus interactifs, traitement des paramètres avec <code>shift</code>.</li>
+                                    <li>Scripts <code>Pseudo_dir</code> et <code>Rech_Exec</code>, expliqués ligne par ligne.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>Je suis devenu autonome en ligne de commande sous Linux. J’ai appris à gérer les droits (umask, 755) et à écrire des scripts Bash avec conditions, boucles et tests sur les fichiers. Je pourrai m’en servir pour automatiser des tâches d’administration.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <figure>
+<pre class="code" tabindex="0" aria-label="Script Pseudo_dir"><code><span class="com">#!/bin/bash</span>
+<span class="com"># Pseudo_dir : liste un répertoire</span>
+<span class="com"># [dossier]  executable*  fichier</span>
+if [ -d $1 ]
+then
+    for p in $( ls $1 )
+    do
+        if [ -d $1/$p ]
+        then echo "[$p]"
+        elif [ -x $1/$p ]
+        then echo "$p*"
+        else echo "$p"
+        fi
+    done
+else
+    echo "$1 n'est pas un répertoire"
+fi</code></pre>
+                                <figcaption>Mon script <code>Pseudo_dir</code> du TP Système 6.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-sae101" class="panneauProjet">
+            <p class="panneauNum num">Projet 07</p>
+                    <header class="projetTete">
+                        
+                        <h3>Se sensibiliser à l’hygiène informatique et à la cybersécurité</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>SAÉ 1.01</dd></div><div><dt>Format</dt><dd>En groupe</dd></div><div><dt>Outils</dt><dd>Exposé, badge CybeR&amp;T</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Connaître les menaces numériques courantes et les bonnes pratiques de base pour protéger un système d’information.</dd></div>
+                            <div><dt>Contexte</dt><dd>Travail en groupe, avec un exposé oral, et un QCM de certification passé individuellement.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>
+                                <ul>
+                                    <li>Exposé sur la sécurité des équipements nomades : recherches, dossier écrit et diaporama présenté à l’oral.</li>
+                                    <li>Préparation et passage du QCM d’hygiène informatique de l’Assemblée des Chefs de Département Réseaux et Télécommunications.</li>
+                                </ul>
+                            </dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai appris à reconnaître les menaces courantes et les bons réflexes pour s’en protéger : mots de passe, mises à jour, chiffrement, sauvegardes, phishing. L’exposé sur les équipements nomades m’a fait travailler la recherche d’informations et la présentation à l’oral. J’ai obtenu le badge CybeR&amp;T le 13 novembre 2026.</dd></div>
+                        </dl>
+                        <div class="projetVisuels">
+                            <button class="badgeCarte planche crop" data-panel="p-cybert">
+                                <span class="badgeNom">Badge CybeR&amp;T</span>
+                                <span class="badgeTexte">Voir le certificat et le vérifier</span>
+                            </button>
+                            <a href="docs/expose-securite-equipements-nomades.pdf" target="_blank" class="downloadDoc">Diaporama de l’exposé : la sécurité des équipements nomades <small>PDF</small><span class="visually-hidden"> (nouvel onglet)</span></a>
+                        </div>
+                    </div>
+                
+        </div>
+        <div id="p-prj-sae104" class="panneauProjet">
+            <p class="panneauNum num">Projet 08</p>
+                    <header class="projetTete">
+                        
+                        <h3>Construire sa page Web</h3>
+                        <dl class="projetMeta"><div><dt>Module</dt><dd>SAÉ 1.04</dd></div><div><dt>Format</dt><dd>Individuel</dd></div><div><dt>Outils</dt><dd>HTML, CSS, JavaScript</dd></div></dl>
+                    </header>
+                    <div class="projetCorps">
+                        <dl class="trame">
+                            <div><dt>Objectif</dt><dd>Réaliser un portfolio pour se présenter, prouver ses compétences et soigner son e-réputation.</dd></div>
+                            <div><dt>Contexte</dt><dd>Travail individuel, à partir d’un cahier des charges que j’ai rédigé.</dd></div>
+                            <div><dt>Travail réalisé</dt><dd>Structure HTML, mise en forme CSS, interactions en JavaScript, adaptation mobile et accessibilité au clavier.</dd></div>
+                            <div><dt>Ce que j’ai appris</dt><dd>J’ai appris les bases du HTML, du CSS et du JavaScript, à adapter une page au mobile et à la rendre utilisable au clavier. J’ai aussi appris à rédiger un cahier des charges avant de coder. Le résultat, c’est le site que vous êtes en train de lire.</dd></div>
+                        </dl>
+                    </div>
+                
+        </div>
+
+        <div id="p-but">
+            <h3>BUT Réseaux et Télécommunications</h3>
+            <dl class="overlayBref">
+                <div><dt>Établissement</dt><dd>IUT Clermont Auvergne, Aubière (63)</dd></div>
+                <div><dt>Années</dt><dd>2026 à 2029 (1<sup>re</sup> année en cours)</dd></div>
+                <div><dt>Diplôme</dt><dd>Bachelor Universitaire de Technologie (Bac+3)</dd></div>
+                <div><dt>Statut</dt><dd>En cours</dd></div>
+            </dl>
+            <figure class="overlayFigure">
+                <img src="images/but-tp.jpg" alt="Paillasse de TP à l'IUT : oscilloscope, générateur et câble Ethernet de 20 mètres en cours de mesure" width="1200" height="777">
+                <figcaption>En TP de mesure à l’IUT : caractérisation d’un câble Ethernet.</figcaption>
+            </figure>
+            <h4>La formation</h4>
+            <p>Un diplôme professionnalisant qui couvre les réseaux informatiques, les télécommunications, la programmation et la cybersécurité, avec beaucoup de TP et des projets en équipe (SAÉ). À partir de la 2<sup>e</sup> année, la formation continue dans son parcours Cybersécurité.</p>
+            <h4>Pourquoi ce choix ?</h4>
+            <p>J’aime le concret : intervenir sur du matériel, régler de vrais problèmes, automatiser ce qui peut l’être. Le secteur offre aussi de bons débouchés.</p>
+        </div>
+
+        <div id="p-daeu">
+            <h3>DAEU B (option scientifique)</h3>
+            <dl class="overlayBref">
+                <div><dt>Établissement</dt><dd>Université Grenoble Alpes, Grenoble (38)</dd></div>
+                <div><dt>Année</dt><dd>2025 à 2026</dd></div>
+                <div><dt>Diplôme</dt><dd>Diplôme d’Accès aux Études Universitaires (équivalent bac scientifique)</dd></div>
+            </dl>
+            <h4>Objectif</h4>
+            <p>Me remettre à niveau en mathématiques et en physique pour préparer mon entrée en BUT Réseaux et Télécommunications.</p>
+        </div>
+
+        <div id="p-dscg">
+            <h3>DSCG, préparé en alternance</h3>
+            <dl class="overlayBref">
+                <div><dt>Établissement</dt><dd>IUT2 de Grenoble, Grenoble (38)</dd></div>
+                <div><dt>Années</dt><dd>2022 à 2025, en alternance au cabinet AACE</dd></div>
+                <div><dt>Diplôme</dt><dd>Diplôme Supérieur de Comptabilité et de Gestion (niveau Bac+5)</dd></div>
+                <div><dt>Statut</dt><dd>Formation suivie, mémoire validé</dd></div>
+            </dl>
+            <h4>Mémoire</h4>
+            <p>Une méthode d’audit adaptée aux organismes de formation.</p>
+            <h4>Mes notes (session 2025)</h4>
+            <table class="notes">
+                <thead><tr><th scope="col">Épreuve</th><th scope="col">Note</th></tr></thead>
+                <tbody>
+                    <tr><td>Gestion juridique, fiscale et sociale</td><td class="num">6,00/20</td></tr>
+                    <tr><td>Finance</td><td class="num">10,00/20</td></tr>
+                    <tr><td>Management et contrôle de gestion</td><td class="num">8,25/20</td></tr>
+                    <tr><td>Comptabilité et audit</td><td class="num">6,75/20</td></tr>
+                    <tr><td>Management des systèmes d’information</td><td class="num">9,25/20</td></tr>
+                    <tr><td>Anglais des affaires</td><td class="num">11,00/20</td></tr>
+                    <tr><td>Mémoire</td><td class="num">14,00/20</td></tr>
+                </tbody>
+            </table>
+            <h4>Documents</h4>
+            <div class="overlayDownload">
+                <a href="docs/releve-dscg-2025.pdf" target="_blank" class="downloadDoc">Relevé de notes <small>PDF</small><span class="visually-hidden"> (nouvel onglet)</span></a>
+            </div>
+        </div>
+
+        <div id="p-dcg">
+            <h3>DCG, Diplôme de Comptabilité et de Gestion</h3>
+            <dl class="overlayBref">
+                <div><dt>Établissement</dt><dd>IUT2 de Grenoble, Grenoble (38)</dd></div>
+                <div><dt>Années</dt><dd>2018 à 2022</dd></div>
+                <div><dt>Diplôme</dt><dd>DCG (Bac+3)</dd></div>
+                <div><dt>Statut</dt><dd>Obtenu, session 2022</dd></div>
+            </dl>
+            <h4>Documents</h4>
+            <div class="overlayDownload">
+                <a href="docs/attestation-dcg-2022.pdf" target="_blank" class="downloadDoc">Attestation de réussite <small>PDF</small><span class="visually-hidden"> (nouvel onglet)</span></a>
+            </div>
+        </div>
+
+        <div id="p-bac">
+            <h3>Baccalauréat ES</h3>
+            <dl class="overlayBref">
+                <div><dt>Établissement</dt><dd>Lycée Aristide Bergès, Seyssinet-Pariset (38)</dd></div>
+                <div><dt>Année</dt><dd>2018</dd></div>
+                <div><dt>Statut</dt><dd>Obtenu</dd></div>
+            </dl>
+        </div>
+
+        <div id="p-aace">
+            <h3>Collaborateur comptable et auditeur</h3>
+            <dl class="overlayBref">
+                <div><dt>Entreprise</dt><dd>Cabinet AACE (Alpes Audit Conseils Expertises), Seyssins (38)</dd></div>
+                <div><dt>Période</dt><dd>sept. 2022 à janv. 2026</dd></div>
+                <div><dt>Contrat</dt><dd>alternance de 3 ans puis CDD</dd></div>
+            </dl>
+            <h4>Objectif</h4>
+            <p>Tenir et réviser les comptes d’un portefeuille de clients et participer aux missions d’audit légal.</p>
+            <h4>Contexte</h4>
+            <p>Au sein de l’équipe du cabinet, avec de plus en plus d’autonomie sur mes propres dossiers.</p>
+            <h4>Travail réalisé</h4>
+            <ul>
+                <li>Tenue comptable d’une vingtaine de dossiers (SAS, SARL, SCI)</li>
+                <li>Révision des comptes par cycles et déclarations fiscales (TVA, IS, DAS2)</li>
+                <li>Audit légal : contrôle interne, vérification des procédures, conformité et intégrité des données</li>
+                <li>Relais avec le prestataire informatique lors d’une panne critique du réseau et des serveurs</li>
+            </ul>
+            <h4>Résultats</h4>
+            <p>J’en garde la rigueur, le sens de la confidentialité et une méthode de diagnostic. C’est aussi là que j’ai décidé de me reconvertir dans les réseaux.</p>
+        </div>
+
+        <div id="p-bps">
+            <h3>Stagiaire comptable</h3>
+            <dl class="overlayBref">
+                <div><dt>Entreprise</dt><dd>Société BPS, Seyssinet-Pariset (38)</dd></div>
+                <div><dt>Période</dt><dd>juin à juillet 2020</dd></div>
+                <div><dt>Contrat</dt><dd>stage</dd></div>
+            </dl>
+            <h4>Travail réalisé</h4>
+            <ul>
+                <li>Saisie de pièces comptables et déclarations de TVA</li>
+                <li>Mise en place et paramétrage d’un progiciel</li>
+            </ul>
+            <h4>Résultats</h4>
+            <p>Rapport de stage : « Quels sont les enjeux de la comptabilisation de la cryptomonnaie ? »</p>
+        </div>
+
+        <div id="p-cybert">
+            <h3>CybeR&amp;T, hygiène informatique</h3>
+            <dl class="overlayBref">
+                <div><dt>Délivré par</dt><dd>Assemblée des Chefs de Département Réseaux et Télécommunications</dd></div>
+                <div><dt>Date</dt><dd>13 novembre 2026</dd></div>
+                <div><dt>Type</dt><dd>Open Badge (QCM réussi à 75 % minimum)</dd></div>
+            </dl>
+            <h4>Ce que valide ce badge</h4>
+            <ul>
+                <li>Identifier les différents types de menaces numériques</li>
+                <li>Mettre à jour un système et ses applications, utiliser un antivirus</li>
+                <li>Choisir et gérer ses mots de passe, créer des profils utilisateurs</li>
+                <li>Sauvegarder et chiffrer ses données</li>
+                <li>Utiliser un Wi-Fi public en sécurité et vérifier le chiffrement des échanges</li>
+                <li>Vérifier un nom de domaine, des liens et des pièces jointes (phishing)</li>
+            </ul>
+            <h4>Documents</h4>
+            <div class="overlayDownload">
+                <a href="docs/CybeRT-Hygiene-Informatique.pdf" target="_blank" class="downloadDoc">Certificat <small>PDF</small><span class="visually-hidden"> (nouvel onglet)</span></a>
+                <a href="https://openbadgefactory.com/validator?id=a8518c371620eed3b2423f44827904d3e5718201&amp;lang=fr" target="_blank" rel="noopener" class="downloadDoc">Vérifier le badge <small>En ligne</small><span class="visually-hidden"> (nouvel onglet)</span></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="theme/main.js"></script>
+</body>
+</html>

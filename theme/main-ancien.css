@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+}
+
+html{
+    font-family:Roboto, sans-serif;
+    font-size: 16px;
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color:#222222;
+    color:whitesmoke;
+
+    position:fixed;
+    box-sizing:border-box;
+    width:100%;
+}
+
+nav p {
+    font-size: 1.3rem;
+
+}
+
+nav ul{
+    display:flex;
+    /*flex-direction: row;*/
+    gap:1rem;
+    list-style:none;
+}
+
+nav a{
+    color:whitesmoke;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:crimson;
+}
+
+header{
+    min-height: 100vh;
+    background-image: url(gfx/header.jpg);
+    background-size: cover;
+    background-position: center right;
+
+    display:flex;
+    align-items:center;
+
+    padding-left:  20vw;
+
+    color:whitesmoke;
+    font-size: 2rem;
+
+}
+
+header a{
+    color:whitesmoke;
+    text-decoration:none;
+}
+
+header a:hover{
+    color:crimson;
+}
+
+header a span {
+    display:none;
+}
+
+
+#projets>div{
+    max-width: 1024px;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:1rem;
+
+}
+#projets article{
+    border: 1px solid grey;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    box-shadow: 0 0 5px lightgrey;
+
+}
+
+#projets article>img{
+    width:100%;
+    border-radius: 0.5rem;
+}
+
+@media screen and (max-width: 768px){
+    #projets>div{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media screen and (max-width: 480px){
+    #projets>div{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
